@@ -1,0 +1,10 @@
+name: SimpleSettings
+version: '1.0'
+author: narengiy
+main: me.narengiy.SimpleSettings
+api-version: '1.21'
+softdepend: [Essentials]
+commands:
+  settings:
+    description: Open the settings menu
+    usage: /settings
